@@ -1,22 +1,32 @@
 # Creator Analytics
 
-콘텐츠 크리에이터와 퀴즈 사이트를 위한 간단한 오픈소스 분석 도구입니다.
+퀴즈와 콘텐츠 결과를 유형별로 집계하는 스크립트입니다.
 
-- Google Sheets 연동 헬퍼
-- 방문자/완료율 기본 집계 예시
-- 퀴즈 결과 분포 정리용 스크립트
-
-Python으로 작성된 가벼운 유틸리티입니다.
-
-## 특징
-- Google Sheets와 쉽게 연동
-- 간단한 데이터 정리 기능
-- 확장 가능한 구조
-- MIT 라이선스
+한 줄에 결과 하나가 들어 있는 텍스트 파일을 읽어 인원수와 비율을 출력합니다.
 
 ## 사용법
+
 ```bash
 git clone https://github.com/kevinffo2/creator-analytics.git
 cd creator-analytics
-pip install -r requirements.txt
+python analyze.py results.txt
+```
+
+`results.txt` 예시는 아래와 같습니다.
+
+```text
+리더형
+안정형
+리더형
+탐험형
+```
+
+파일을 생략하면 내장된 예시 데이터로 실행됩니다.
+
+```bash
 python analyze.py
+```
+
+## 라이선스
+
+MIT License
